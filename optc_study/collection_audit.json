@@ -1,0 +1,1358 @@
+{
+  "status": "collected_not_evaluated",
+  "started_utc": "2026-12-02T10:44:46.132102+00:00",
+  "label_semantics": "upstream_process_attribution_not_adjudicated_actions",
+  "unit_primary": "PROCESS/CREATE",
+  "unit_secondary": "SHELL/COMMAND",
+  "access_mask_boundary": "unsupported",
+  "script_hashes": {
+    "optc_collect.py": "af4d8ade0e0c1966d5cc79d2c013555ff0fab189714ecc6b7cba39dea7b2d43d",
+    "test_core.py": "f327f567978953afcea860f7d3db3e57970b0fad93cb5c0433905101bd2370e2",
+    "optc_core.py": "1828beccffc9e02f5e831a90cbbad21d3f152118f2a1aa372d78cbd2fac27f3c"
+  },
+  "python": "3.13.16",
+  "label_commit": "644f41fb0a955e471f34bed016fb2bfd9c74dc04",
+  "dataset_version": [
+    1,
+    0
+  ],
+  "benign_archive_metadata": {
+    "id": 713542,
+    "persistentId": "doi:10.57745/EG2WAI",
+    "pidURL": "https://doi.org/10.57745/EG2WAI",
+    "filename": "2019-09-16.tar",
+    "contentType": "application/x-tar",
+    "filesize": 13437603840,
+    "description": "",
+    "storageIdentifier": "inria://prod-inria:19bb7857f45-9f4528378518",
+    "rootDataFileId": -1,
+    "md5": "a089930bff20523f654d007fd39e4a26",
+    "checksum": {
+      "type": "MD5",
+      "value": "a089930bff20523f654d007fd39e4a26"
+    },
+    "creationDate": "2026-01-13"
+  },
+  "label_archive_sha256": "9c686bcf5771be35d11f15903c8d50cfabcdde52b9d942ce05e666e29ab764f0",
+  "label_counts": {
+    "sc1": 124217,
+    "sc2": 205617,
+    "sc3": 30733
+  },
+  "properties_by_unit": {
+    "PROCESS/CREATE": {
+      "acuity_level": 746,
+      "command_line": 746,
+      "image_path": 746,
+      "parent_image_path": 746,
+      "sid": 746,
+      "user": 746
+    },
+    "MODULE/LOAD": {
+      "acuity_level": 20217,
+      "base_address": 20217,
+      "image_path": 20217,
+      "module_path": 20217
+    },
+    "FILE/READ": {
+      "acuity_level": 21833,
+      "file_path": 19201,
+      "image_path": 21830,
+      "size": 21833
+    },
+    "PROCESS/OPEN": {
+      "acuity_level": 15637,
+      "command_line": 15620,
+      "image_path": 15634,
+      "parent_image_path": 15634
+    },
+    "THREAD/REMOTE_CREATE": {
+      "acuity_level": 684,
+      "image_path": 683,
+      "src_pid": 684,
+      "src_tid": 684,
+      "stack_base": 684,
+      "stack_limit": 684,
+      "start_address": 684,
+      "subprocess_tag": 684,
+      "tgt_pid": 684,
+      "tgt_pid_uuid": 684,
+      "tgt_tid": 684,
+      "user_stack_base": 684,
+      "user_stack_limit": 684
+    },
+    "THREAD/CREATE": {
+      "acuity_level": 10137,
+      "image_path": 10127,
+      "src_pid": 10137,
+      "src_tid": 10137,
+      "stack_base": 10137,
+      "stack_limit": 10137,
+      "start_address": 10137,
+      "subprocess_tag": 10137,
+      "tgt_pid": 10137,
+      "tgt_tid": 10137,
+      "user_stack_base": 10137,
+      "user_stack_limit": 10137
+    },
+    "THREAD/TERMINATE": {
+      "acuity_level": 11578,
+      "image_path": 11551,
+      "src_pid": 11578,
+      "src_tid": 11578,
+      "stack_base": 11578,
+      "stack_limit": 11578,
+      "start_address": 11578,
+      "subprocess_tag": 11578,
+      "tgt_pid": 11578,
+      "tgt_tid": 11578,
+      "user_stack_base": 11578,
+      "user_stack_limit": 11578
+    },
+    "FILE/CREATE": {
+      "acuity_level": 6185,
+      "file_path": 6185,
+      "image_path": 6185
+    },
+    "FILE/WRITE": {
+      "acuity_level": 7200,
+      "file_path": 6705,
+      "image_path": 7200,
+      "size": 7200
+    },
+    "FILE/DELETE": {
+      "acuity_level": 1320,
+      "file_path": 1320,
+      "image_path": 1320,
+      "info_class": 653
+    },
+    "SHELL/COMMAND": {
+      "acuity_level": 168405,
+      "context_info": 168405,
+      "image_path": 168405,
+      "payload": 168405
+    },
+    "FLOW/MESSAGE": {
+      "acuity_level": 65878,
+      "dest_ip": 65878,
+      "dest_port": 65878,
+      "direction": 65878,
+      "end_time": 31515,
+      "image_path": 65878,
+      "l4protocol": 65878,
+      "size": 65877,
+      "src_ip": 65878,
+      "src_port": 65878,
+      "start_time": 31515
+    },
+    "FLOW/START": {
+      "acuity_level": 25269,
+      "dest_ip": 25269,
+      "dest_port": 25269,
+      "direction": 25269,
+      "image_path": 25269,
+      "l4protocol": 25269,
+      "src_ip": 25269,
+      "src_port": 25269
+    },
+    "PROCESS/TERMINATE": {
+      "acuity_level": 728,
+      "command_line": 724,
+      "image_path": 724,
+      "parent_image_path": 724,
+      "sid": 728,
+      "user": 728
+    },
+    "REGISTRY/ADD": {
+      "acuity_level": 175,
+      "data": 173,
+      "image_path": 175,
+      "key": 175,
+      "type": 171,
+      "value": 173
+    },
+    "REGISTRY/REMOVE": {
+      "acuity_level": 27,
+      "data": 27,
+      "image_path": 27,
+      "key": 27,
+      "value": 27
+    },
+    "FILE/MODIFY": {
+      "acuity_level": 887,
+      "file_path": 863,
+      "image_path": 887,
+      "info_class": 887
+    },
+    "FILE/RENAME": {
+      "acuity_level": 2796,
+      "file_path": 2779,
+      "image_path": 2796,
+      "new_path": 2796
+    },
+    "REGISTRY/EDIT": {
+      "acuity_level": 161,
+      "data": 161,
+      "image_path": 161,
+      "key": 161,
+      "type": 161,
+      "value": 155
+    },
+    "FLOW/OPEN": {
+      "acuity_level": 704,
+      "direction": 704,
+      "image_path": 704,
+      "l4protocol": 704,
+      "src_ip": 704,
+      "src_port": 704
+    }
+  },
+  "csv_hashes": {
+    "labelling/host/ground_truths/ground_truth_corrected_sc1_updated.csv": "87e53d592c661080c355b4bd3c3e9ad603b863ab7c1db242177e2afc401bec93",
+    "labelling/host/ground_truths/ground_truth_corrected_sc2_updated.csv": "17d8286004e141db6b034f6acca4bf282429d32d092442b3188a3af0563fdba4",
+    "labelling/host/ground_truths/ground_truth_corrected_sc3_updated.csv": "9e8a9b1f302b987c085d3efee9d8e787beca2cb4b59a194fb9d7043268aca0e1"
+  },
+  "creation_reconciliation": {
+    "sysclient0104": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0170": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0201": {
+      "creation_events": 272,
+      "distinct_host_pid": 216,
+      "distinct_object_id": 272,
+      "csv_rows": 216,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 56
+    },
+    "sysclient0205": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0255": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0321": {
+      "creation_events": 1,
+      "distinct_host_pid": 1,
+      "distinct_object_id": 1,
+      "csv_rows": 1,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0355": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0402": {
+      "creation_events": 262,
+      "distinct_host_pid": 213,
+      "distinct_object_id": 262,
+      "csv_rows": 213,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 49
+    },
+    "sysclient0419": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0462": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0503": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0559": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0609": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0660": {
+      "creation_events": 4,
+      "distinct_host_pid": 4,
+      "distinct_object_id": 4,
+      "csv_rows": 4,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0771": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0874": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0955": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0005": {
+      "creation_events": 25,
+      "distinct_host_pid": 25,
+      "distinct_object_id": 25,
+      "csv_rows": 25,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0010": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0069": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0203": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0358": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0501": {
+      "creation_events": 68,
+      "distinct_host_pid": 65,
+      "distinct_object_id": 68,
+      "csv_rows": 65,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 3
+    },
+    "sysclient0618": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0811": {
+      "creation_events": 3,
+      "distinct_host_pid": 3,
+      "distinct_object_id": 3,
+      "csv_rows": 3,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0851": {
+      "creation_events": 2,
+      "distinct_host_pid": 2,
+      "distinct_object_id": 2,
+      "csv_rows": 2,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    },
+    "sysclient0974": {
+      "creation_events": 7,
+      "distinct_host_pid": 5,
+      "distinct_object_id": 7,
+      "csv_rows": 5,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 2
+    },
+    "sysclient0051": {
+      "creation_events": 57,
+      "distinct_host_pid": 55,
+      "distinct_object_id": 57,
+      "csv_rows": 56,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 2
+    },
+    "sysclient0351": {
+      "creation_events": 9,
+      "distinct_host_pid": 9,
+      "distinct_object_id": 9,
+      "csv_rows": 12,
+      "creation_pids_absent_from_csv": 0,
+      "repeated_pid_creation_events": 0
+    }
+  },
+  "archive_member_count": 350,
+  "selected_hosts": [
+    "sysclient0121",
+    "sysclient0106",
+    "sysclient0115",
+    "sysclient0173",
+    "sysclient0169",
+    "sysclient0162",
+    "sysclient0221",
+    "sysclient0220",
+    "sysclient0202",
+    "sysclient0252",
+    "sysclient0254",
+    "sysclient0264",
+    "sysclient0279",
+    "sysclient0281",
+    "sysclient0277",
+    "sysclient0309",
+    "sysclient0303",
+    "sysclient0305",
+    "sysclient0341",
+    "sysclient0346",
+    "sysclient0333",
+    "sysclient0372",
+    "sysclient0371",
+    "sysclient0359",
+    "sysclient0396",
+    "sysclient0378",
+    "sysclient0377",
+    "sysclient0416",
+    "sysclient0418",
+    "sysclient0411",
+    "sysclient0429",
+    "sysclient0432",
+    "sysclient0440",
+    "sysclient0454",
+    "sysclient0469",
+    "sysclient0460",
+    "sysclient0491",
+    "sysclient0490",
+    "sysclient0492",
+    "sysclient0064",
+    "sysclient0074",
+    "sysclient0072"
+  ],
+  "whole_archive_md5_verified": false,
+  "sampling": "3 hash-priority non-attributed clients per available AIA group; 8 hash-priority events per host/unit/hour after whole member scan",
+  "finished_utc": "2026-12-02T11:05:02.364435+00:00",
+  "member_provenance": [
+    {
+      "name": "2019-09-16/AIA-101-125/AIA-101-125.ecar-2019-09-16-sysclient0121.json.gz",
+      "offset": 12614838784,
+      "size": 6805301,
+      "host": "sysclient0121",
+      "group": "AIA-101-125",
+      "sha256": "fbf11cc3895af9bf4168add7ca013b0a8d9ece5666d33dea9fba24a6b846783e",
+      "gzip_eof_verified": true,
+      "lines": 126213,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 89
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-101-125/AIA-101-125.ecar-2019-09-16-sysclient0106.json.gz",
+      "offset": 12574577664,
+      "size": 6467613,
+      "host": "sysclient0106",
+      "group": "AIA-101-125",
+      "sha256": "1d3e40c2704f3d870732b248e23f95b97d1fd7b06f368e912d9f5d79a75603a3",
+      "gzip_eof_verified": true,
+      "lines": 120125,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 90
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-101-125/AIA-101-125.ecar-2019-09-16-sysclient0115.json.gz",
+      "offset": 12587934720,
+      "size": 6645726,
+      "host": "sysclient0115",
+      "group": "AIA-101-125",
+      "sha256": "31efe5a4f2e7561a4604eb7a0f82158c5671ae54b43ed2b8ca8aee8db24044ef",
+      "gzip_eof_verified": true,
+      "lines": 121053,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 82
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-151-175/AIA-151-175.ecar-2019-09-16-sysclient0173.json.gz",
+      "offset": 4071364096,
+      "size": 6042454,
+      "host": "sysclient0173",
+      "group": "AIA-151-175",
+      "sha256": "9f0d2fe5d3ab81f9d4a3b7f5b2cdecd6e0afa4a00ed67ca834a1cd9bb0e5f80c",
+      "gzip_eof_verified": true,
+      "lines": 110617,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 92
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-151-175/AIA-151-175.ecar-2019-09-16-sysclient0169.json.gz",
+      "offset": 4139996672,
+      "size": 6073085,
+      "host": "sysclient0169",
+      "group": "AIA-151-175",
+      "sha256": "2b31bb7204ede1d11b70314b7f201f2254e466193ed05abda8d8f7ba22f43e15",
+      "gzip_eof_verified": true,
+      "lines": 110843,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 75
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-151-175/AIA-151-175.ecar-2019-09-16-sysclient0162.json.gz",
+      "offset": 4077407232,
+      "size": 62588751,
+      "host": "sysclient0162",
+      "group": "AIA-151-175",
+      "sha256": "539c3a2e6a7e2fb65648e68afe898726ab76e4e672f58f88d27ce641fc5ab64f",
+      "gzip_eof_verified": true,
+      "lines": 1119301,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1106
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-201-225/AIA-201-225.ecar-2019-09-16-sysclient0221.json.gz",
+      "offset": 1790249472,
+      "size": 73368173,
+      "host": "sysclient0221",
+      "group": "AIA-201-225",
+      "sha256": "05bf1d743c1e8e5b9bb711e14c3abbcd233d6377d5c991649a56d3859c825e32",
+      "gzip_eof_verified": true,
+      "lines": 1302337,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1221
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-201-225/AIA-201-225.ecar-2019-09-16-sysclient0220.json.gz",
+      "offset": 1863618560,
+      "size": 71157671,
+      "host": "sysclient0220",
+      "group": "AIA-201-225",
+      "sha256": "12fcc107690bdb1f12203d9271e8d53e477d7d024e93318ec4f516f255a8d6e4",
+      "gzip_eof_verified": true,
+      "lines": 1277449,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1184
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-201-225/AIA-201-225.ecar-2019-09-16-sysclient0202.json.gz",
+      "offset": 1700707328,
+      "size": 89541306,
+      "host": "sysclient0202",
+      "group": "AIA-201-225",
+      "sha256": "f0ca2cd47924af45c692205f1869bdb32e291cb507989b4364eb604a55cdddfd",
+      "gzip_eof_verified": true,
+      "lines": 1636537,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1840
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-251-275/AIA-251-275.ecar-2019-09-16-sysclient0252.json.gz",
+      "offset": 825521152,
+      "size": 94837308,
+      "host": "sysclient0252",
+      "group": "AIA-251-275",
+      "sha256": "5351decb5fe167703c95be56f7179810abd8e6d7772624e07ce0f791ea4a4781",
+      "gzip_eof_verified": true,
+      "lines": 1715207,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1933
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-251-275/AIA-251-275.ecar-2019-09-16-sysclient0254.json.gz",
+      "offset": 1536,
+      "size": 63678765,
+      "host": "sysclient0254",
+      "group": "AIA-251-275",
+      "sha256": "ad55707da4bd769aa6d07e5a639bcfe8c47891b819d2f43f586c92c540bfbc8c",
+      "gzip_eof_verified": true,
+      "lines": 1137342,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1153
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-251-275/AIA-251-275.ecar-2019-09-16-sysclient0264.json.gz",
+      "offset": 820765184,
+      "size": 4755285,
+      "host": "sysclient0264",
+      "group": "AIA-251-275",
+      "sha256": "921c6a4a0ac8b83599b38937b8136c1acd5954852a3fc3d326760602b9b86efa",
+      "gzip_eof_verified": true,
+      "lines": 85158,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 79
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-276-300/AIA-276-300.ecar-2019-09-16-sysclient0279.json.gz",
+      "offset": 9055387648,
+      "size": 62409560,
+      "host": "sysclient0279",
+      "group": "AIA-276-300",
+      "sha256": "a771739bce4e63c70ace3d99fef2fada515aad7b787851ef5bfe82fb70b44998",
+      "gzip_eof_verified": true,
+      "lines": 1115578,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1195
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-276-300/AIA-276-300.ecar-2019-09-16-sysclient0281.json.gz",
+      "offset": 8993951232,
+      "size": 61435837,
+      "host": "sysclient0281",
+      "group": "AIA-276-300",
+      "sha256": "177e6ea088aed34c421d6cfef2ce4dc5d7a160d20c69e048061155da115406c2",
+      "gzip_eof_verified": true,
+      "lines": 1098925,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1070
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-276-300/AIA-276-300.ecar-2019-09-16-sysclient0277.json.gz",
+      "offset": 9902938624,
+      "size": 85306669,
+      "host": "sysclient0277",
+      "group": "AIA-276-300",
+      "sha256": "c90d91e6d2f4e749ec23e14fc3cdebeee320438edf417a20c118ae9f7e63e887",
+      "gzip_eof_verified": true,
+      "lines": 1534308,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1859
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-301-325/AIA-301-325.ecar-2019-09-16-sysclient0309.json.gz",
+      "offset": 5528956416,
+      "size": 4574871,
+      "host": "sysclient0309",
+      "group": "AIA-301-325",
+      "sha256": "41eae945f472ab8d7d72840b04c336f22843e4cbf4f439d36e36d0acff7df391",
+      "gzip_eof_verified": true,
+      "lines": 83496,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 87
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-301-325/AIA-301-325.ecar-2019-09-16-sysclient0303.json.gz",
+      "offset": 5609568768,
+      "size": 63824584,
+      "host": "sysclient0303",
+      "group": "AIA-301-325",
+      "sha256": "cf762eecb1e3b1a65806b512deb132ef6d8738b350e8e304d2dc464c4d5e5b7a",
+      "gzip_eof_verified": true,
+      "lines": 1142799,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1125
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-301-325/AIA-301-325.ecar-2019-09-16-sysclient0305.json.gz",
+      "offset": 4892688896,
+      "size": 60415307,
+      "host": "sysclient0305",
+      "group": "AIA-301-325",
+      "sha256": "337496e9558d5e8167e7e9a4dec4182612bddd7fb4ae5036ee591f2b444c7c51",
+      "gzip_eof_verified": true,
+      "lines": 1078436,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1136
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-326-350/AIA-326-350.ecar-2019-09-16-sysclient0341.json.gz",
+      "offset": 6277928448,
+      "size": 4161509,
+      "host": "sysclient0341",
+      "group": "AIA-326-350",
+      "sha256": "15950a81fe7e28959a7295f09d63ac8a8fab73b3e134666e83049205983f1b10",
+      "gzip_eof_verified": true,
+      "lines": 75787,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 70
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-326-350/AIA-326-350.ecar-2019-09-16-sysclient0346.json.gz",
+      "offset": 6475588608,
+      "size": 43890842,
+      "host": "sysclient0346",
+      "group": "AIA-326-350",
+      "sha256": "e9fc58d698380290dfa00d0c6fc305cfb6d86b110afb6d19bb990017294d47e1",
+      "gzip_eof_verified": true,
+      "lines": 807124,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 407
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-326-350/AIA-326-350.ecar-2019-09-16-sysclient0333.json.gz",
+      "offset": 6717940224,
+      "size": 59104505,
+      "host": "sysclient0333",
+      "group": "AIA-326-350",
+      "sha256": "8e60ade8d310d86347161a585bd2b308d8914db42d4d7b4f561b1c5cfddb042c",
+      "gzip_eof_verified": true,
+      "lines": 1059395,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1024
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-351-375/AIA-351-375.ecar-2019-09-16-sysclient0372.json.gz",
+      "offset": 11303058432,
+      "size": 42922238,
+      "host": "sysclient0372",
+      "group": "AIA-351-375",
+      "sha256": "2e22ab2c04d8751b44b6d2e49df999bc41df2b6a5048e7afb18abfcf24cc1fc6",
+      "gzip_eof_verified": true,
+      "lines": 788767,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 446
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-351-375/AIA-351-375.ecar-2019-09-16-sysclient0371.json.gz",
+      "offset": 10596726272,
+      "size": 67601769,
+      "host": "sysclient0371",
+      "group": "AIA-351-375",
+      "sha256": "b192cb1afbc73b93304121ef0b3031bb1b05d786bf0e1a2a67189aa93a848d3f",
+      "gzip_eof_verified": true,
+      "lines": 1180076,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 868
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-351-375/AIA-351-375.ecar-2019-09-16-sysclient0359.json.gz",
+      "offset": 11038376960,
+      "size": 65656446,
+      "host": "sysclient0359",
+      "group": "AIA-351-375",
+      "sha256": "333a0b17795eac1a0adca57f59e62a3d1236f48d140b509bc66747fe7123e91e",
+      "gzip_eof_verified": true,
+      "lines": 1165799,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1251
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-376-400/AIA-376-400.ecar-2019-09-16-sysclient0396.json.gz",
+      "offset": 8788049920,
+      "size": 3650895,
+      "host": "sysclient0396",
+      "group": "AIA-376-400",
+      "sha256": "7392aeaaf3c4a449bc11b5a84ac26160ed0b9cfa6c82afd4b6e93ebcd14a2fbd",
+      "gzip_eof_verified": true,
+      "lines": 65685,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 83
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-376-400/AIA-376-400.ecar-2019-09-16-sysclient0378.json.gz",
+      "offset": 8784347648,
+      "size": 3701666,
+      "host": "sysclient0378",
+      "group": "AIA-376-400",
+      "sha256": "a6c645937b478132179ea6943232c6fb5748474e7291770f36f686b0ce577fdc",
+      "gzip_eof_verified": true,
+      "lines": 66354,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 84
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-376-400/AIA-376-400.ecar-2019-09-16-sysclient0377.json.gz",
+      "offset": 8557257728,
+      "size": 46962737,
+      "host": "sysclient0377",
+      "group": "AIA-376-400",
+      "sha256": "b31be524e6744493c4157485d6645ef69afea1a2f9f45783c304ec09f1eb066d",
+      "gzip_eof_verified": true,
+      "lines": 854374,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 413
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-401-425/AIA-401-425.ecar-2019-09-16-sysclient0416.json.gz",
+      "offset": 2821804544,
+      "size": 44452241,
+      "host": "sysclient0416",
+      "group": "AIA-401-425",
+      "sha256": "18a2ccf62eb41c865435dd2096f2c19715561abf642eebd54c3a97fab90ed2ec",
+      "gzip_eof_verified": true,
+      "lines": 807569,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 414
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-401-425/AIA-401-425.ecar-2019-09-16-sysclient0418.json.gz",
+      "offset": 2933700608,
+      "size": 78632363,
+      "host": "sysclient0418",
+      "group": "AIA-401-425",
+      "sha256": "a06dec7b11bd0957962f3c62c7e470d57e09b54ba81fa5a7d0b49ca3a519ff06",
+      "gzip_eof_verified": true,
+      "lines": 1367847,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1216
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-401-425/AIA-401-425.ecar-2019-09-16-sysclient0411.json.gz",
+      "offset": 2866257408,
+      "size": 3059948,
+      "host": "sysclient0411",
+      "group": "AIA-401-425",
+      "sha256": "cbfae40686f32146c201ec550baab6e9e881bda131a87b1d97fe218a9dfbf780",
+      "gzip_eof_verified": true,
+      "lines": 55010,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 69
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-426-450/AIA-426-450.ecar-2019-09-16-sysclient0429.json.gz",
+      "offset": 12899152384,
+      "size": 61428350,
+      "host": "sysclient0429",
+      "group": "AIA-426-450",
+      "sha256": "e7178cec513143dcaf7ea3a32664e127895fe77b07ca5821675bd62b80ccbf94",
+      "gzip_eof_verified": true,
+      "lines": 1089269,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1070
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-426-450/AIA-426-450.ecar-2019-09-16-sysclient0432.json.gz",
+      "offset": 12637886464,
+      "size": 61760043,
+      "host": "sysclient0432",
+      "group": "AIA-426-450",
+      "sha256": "a1aab2af240533a396626efe1b5a054ade80210265dc3096a9bcea9d38aa0b59",
+      "gzip_eof_verified": true,
+      "lines": 1095651,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1195
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-426-450/AIA-426-450.ecar-2019-09-16-sysclient0440.json.gz",
+      "offset": 12705103872,
+      "size": 2725107,
+      "host": "sysclient0440",
+      "group": "AIA-426-450",
+      "sha256": "5783af318c118d997a39db689b964a028644ec09bdc1f8b0a1351700f00bc66b",
+      "gzip_eof_verified": true,
+      "lines": 47961,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 80
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-451-475/AIA-451-475.ecar-2019-09-16-sysclient0454.json.gz",
+      "offset": 12076578816,
+      "size": 62934861,
+      "host": "sysclient0454",
+      "group": "AIA-451-475",
+      "sha256": "d9b8eb8203380383f66d5f339a11f755ce1b314068e75836809803d6f46356a6",
+      "gzip_eof_verified": true,
+      "lines": 1107976,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1013
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-451-475/AIA-451-475.ecar-2019-09-16-sysclient0469.json.gz",
+      "offset": 12201049088,
+      "size": 73457525,
+      "host": "sysclient0469",
+      "group": "AIA-451-475",
+      "sha256": "10fd364b5e376a17620beb51cc383aec414b6edad665f3910495a4ea7ca0700b",
+      "gzip_eof_verified": true,
+      "lines": 1311746,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1362
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-451-475/AIA-451-475.ecar-2019-09-16-sysclient0460.json.gz",
+      "offset": 12014059008,
+      "size": 62519156,
+      "host": "sysclient0460",
+      "group": "AIA-451-475",
+      "sha256": "1663f5ca73913326b33b19084578c97a9209cc28b15d0f83c7aee19a8803568a",
+      "gzip_eof_verified": true,
+      "lines": 1106499,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1054
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-476-500/AIA-476-500.ecar-2019-09-16-sysclient0491.json.gz",
+      "offset": 7044021248,
+      "size": 1705689,
+      "host": "sysclient0491",
+      "group": "AIA-476-500",
+      "sha256": "e73920d900d9969c2210f0e533911ef79d206dd0619c8fa377e51ca5c305f2e0",
+      "gzip_eof_verified": true,
+      "lines": 29555,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 74
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-476-500/AIA-476-500.ecar-2019-09-16-sysclient0490.json.gz",
+      "offset": 7213471232,
+      "size": 68662129,
+      "host": "sysclient0490",
+      "group": "AIA-476-500",
+      "sha256": "d9be87752f73ab0794aa85b6eadc980e7d131c7d5bca5e14fbfad86125af478e",
+      "gzip_eof_verified": true,
+      "lines": 1223616,
+      "unit_counts": {
+        "SHELL/COMMAND": 53,
+        "PROCESS/CREATE": 1141
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-476-500/AIA-476-500.ecar-2019-09-16-sysclient0492.json.gz",
+      "offset": 7793061888,
+      "size": 1680638,
+      "host": "sysclient0492",
+      "group": "AIA-476-500",
+      "sha256": "f8336e0fdd6a5bf3f5abd368c86177ecaf8e4feb6eb526da3d12855bc10619e9",
+      "gzip_eof_verified": true,
+      "lines": 29110,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 73
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-51-75/AIA-51-75.ecar-2019-09-16-sysclient0064.json.gz",
+      "offset": 8287001088,
+      "size": 7766925,
+      "host": "sysclient0064",
+      "group": "AIA-51-75",
+      "sha256": "51033205d13334c0fd8fb06582a048626ca2feda35959a429c7bd696e7ac5976",
+      "gzip_eof_verified": true,
+      "lines": 142746,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 105
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-51-75/AIA-51-75.ecar-2019-09-16-sysclient0074.json.gz",
+      "offset": 8264410112,
+      "size": 7450135,
+      "host": "sysclient0074",
+      "group": "AIA-51-75",
+      "sha256": "95e7cb8c1b79c72e5d6853d6d2be2b0410d60b25ac04435d78a82331e6b52949",
+      "gzip_eof_verified": true,
+      "lines": 138678,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 100
+      }
+    },
+    {
+      "name": "2019-09-16/AIA-51-75/AIA-51-75.ecar-2019-09-16-sysclient0072.json.gz",
+      "offset": 8149883904,
+      "size": 7775441,
+      "host": "sysclient0072",
+      "group": "AIA-51-75",
+      "sha256": "6a1ed1751ddada24b6e9575358523e06b744302d702e19602e5d9d5c66462725",
+      "gzip_eof_verified": true,
+      "lines": 144063,
+      "unit_counts": {
+        "SHELL/COMMAND": 52,
+        "PROCESS/CREATE": 96
+      }
+    }
+  ],
+  "stratum_populations": {
+    "sysclient0121|SHELL/COMMAND|19": 52,
+    "sysclient0121|PROCESS/CREATE|19": 79,
+    "sysclient0121|PROCESS/CREATE|20": 7,
+    "sysclient0106|SHELL/COMMAND|19": 52,
+    "sysclient0106|PROCESS/CREATE|19": 80,
+    "sysclient0106|PROCESS/CREATE|20": 7,
+    "sysclient0115|SHELL/COMMAND|19": 52,
+    "sysclient0115|PROCESS/CREATE|19": 70,
+    "sysclient0115|PROCESS/CREATE|20": 9,
+    "sysclient0173|SHELL/COMMAND|19": 52,
+    "sysclient0173|PROCESS/CREATE|19": 81,
+    "sysclient0173|PROCESS/CREATE|20": 8,
+    "sysclient0169|SHELL/COMMAND|19": 52,
+    "sysclient0169|PROCESS/CREATE|19": 65,
+    "sysclient0169|PROCESS/CREATE|20": 7,
+    "sysclient0162|SHELL/COMMAND|19": 52,
+    "sysclient0162|PROCESS/CREATE|19": 74,
+    "sysclient0162|PROCESS/CREATE|20": 354,
+    "sysclient0162|SHELL/COMMAND|20": 1,
+    "sysclient0162|PROCESS/CREATE|21": 219,
+    "sysclient0162|PROCESS/CREATE|22": 200,
+    "sysclient0162|PROCESS/CREATE|23": 253,
+    "sysclient0221|SHELL/COMMAND|19": 52,
+    "sysclient0221|PROCESS/CREATE|19": 67,
+    "sysclient0221|PROCESS/CREATE|20": 419,
+    "sysclient0221|SHELL/COMMAND|20": 1,
+    "sysclient0221|PROCESS/CREATE|21": 197,
+    "sysclient0221|PROCESS/CREATE|22": 262,
+    "sysclient0221|PROCESS/CREATE|23": 270,
+    "sysclient0220|SHELL/COMMAND|19": 52,
+    "sysclient0220|PROCESS/CREATE|19": 67,
+    "sysclient0220|PROCESS/CREATE|20": 444,
+    "sysclient0220|SHELL/COMMAND|20": 1,
+    "sysclient0220|PROCESS/CREATE|21": 197,
+    "sysclient0220|PROCESS/CREATE|22": 196,
+    "sysclient0220|PROCESS/CREATE|23": 274,
+    "sysclient0202|SHELL/COMMAND|19": 52,
+    "sysclient0202|PROCESS/CREATE|19": 80,
+    "sysclient0202|PROCESS/CREATE|20": 435,
+    "sysclient0202|SHELL/COMMAND|20": 1,
+    "sysclient0202|PROCESS/CREATE|21": 450,
+    "sysclient0202|PROCESS/CREATE|22": 406,
+    "sysclient0202|PROCESS/CREATE|23": 463,
+    "sysclient0252|SHELL/COMMAND|19": 52,
+    "sysclient0252|PROCESS/CREATE|19": 69,
+    "sysclient0252|PROCESS/CREATE|20": 615,
+    "sysclient0252|SHELL/COMMAND|20": 1,
+    "sysclient0252|PROCESS/CREATE|21": 484,
+    "sysclient0252|PROCESS/CREATE|22": 300,
+    "sysclient0252|PROCESS/CREATE|23": 459,
+    "sysclient0254|SHELL/COMMAND|19": 52,
+    "sysclient0254|PROCESS/CREATE|19": 72,
+    "sysclient0254|PROCESS/CREATE|20": 388,
+    "sysclient0254|SHELL/COMMAND|20": 1,
+    "sysclient0254|PROCESS/CREATE|21": 180,
+    "sysclient0254|PROCESS/CREATE|22": 216,
+    "sysclient0254|PROCESS/CREATE|23": 291,
+    "sysclient0264|SHELL/COMMAND|19": 52,
+    "sysclient0264|PROCESS/CREATE|19": 65,
+    "sysclient0264|PROCESS/CREATE|20": 11,
+    "sysclient0279|SHELL/COMMAND|19": 52,
+    "sysclient0279|PROCESS/CREATE|19": 66,
+    "sysclient0279|PROCESS/CREATE|20": 413,
+    "sysclient0279|SHELL/COMMAND|20": 1,
+    "sysclient0279|PROCESS/CREATE|21": 224,
+    "sysclient0279|PROCESS/CREATE|22": 200,
+    "sysclient0279|PROCESS/CREATE|23": 286,
+    "sysclient0281|SHELL/COMMAND|19": 52,
+    "sysclient0281|PROCESS/CREATE|19": 68,
+    "sysclient0281|PROCESS/CREATE|20": 347,
+    "sysclient0281|SHELL/COMMAND|20": 1,
+    "sysclient0281|PROCESS/CREATE|21": 209,
+    "sysclient0281|PROCESS/CREATE|22": 180,
+    "sysclient0281|PROCESS/CREATE|23": 260,
+    "sysclient0277|SHELL/COMMAND|19": 52,
+    "sysclient0277|PROCESS/CREATE|19": 85,
+    "sysclient0277|PROCESS/CREATE|20": 547,
+    "sysclient0277|SHELL/COMMAND|20": 1,
+    "sysclient0277|PROCESS/CREATE|21": 453,
+    "sysclient0277|PROCESS/CREATE|22": 367,
+    "sysclient0277|PROCESS/CREATE|23": 400,
+    "sysclient0309|SHELL/COMMAND|19": 52,
+    "sysclient0309|PROCESS/CREATE|19": 78,
+    "sysclient0309|PROCESS/CREATE|20": 6,
+    "sysclient0303|SHELL/COMMAND|19": 52,
+    "sysclient0303|PROCESS/CREATE|19": 72,
+    "sysclient0303|PROCESS/CREATE|20": 341,
+    "sysclient0303|SHELL/COMMAND|20": 1,
+    "sysclient0303|PROCESS/CREATE|21": 209,
+    "sysclient0303|PROCESS/CREATE|22": 222,
+    "sysclient0303|PROCESS/CREATE|23": 275,
+    "sysclient0305|SHELL/COMMAND|19": 52,
+    "sysclient0305|PROCESS/CREATE|19": 70,
+    "sysclient0305|PROCESS/CREATE|20": 384,
+    "sysclient0305|SHELL/COMMAND|20": 1,
+    "sysclient0305|PROCESS/CREATE|21": 209,
+    "sysclient0305|PROCESS/CREATE|22": 191,
+    "sysclient0305|PROCESS/CREATE|23": 275,
+    "sysclient0341|SHELL/COMMAND|19": 52,
+    "sysclient0341|PROCESS/CREATE|19": 61,
+    "sysclient0341|PROCESS/CREATE|20": 6,
+    "sysclient0346|SHELL/COMMAND|19": 52,
+    "sysclient0346|PROCESS/CREATE|19": 57,
+    "sysclient0346|PROCESS/CREATE|20": 237,
+    "sysclient0346|SHELL/COMMAND|20": 1,
+    "sysclient0346|PROCESS/CREATE|21": 35,
+    "sysclient0346|PROCESS/CREATE|22": 38,
+    "sysclient0346|PROCESS/CREATE|23": 34,
+    "sysclient0333|SHELL/COMMAND|19": 52,
+    "sysclient0333|PROCESS/CREATE|19": 67,
+    "sysclient0333|PROCESS/CREATE|20": 335,
+    "sysclient0333|SHELL/COMMAND|20": 1,
+    "sysclient0333|PROCESS/CREATE|21": 167,
+    "sysclient0333|PROCESS/CREATE|22": 172,
+    "sysclient0333|PROCESS/CREATE|23": 277,
+    "sysclient0372|SHELL/COMMAND|19": 52,
+    "sysclient0372|PROCESS/CREATE|19": 71,
+    "sysclient0372|PROCESS/CREATE|20": 244,
+    "sysclient0372|SHELL/COMMAND|20": 1,
+    "sysclient0372|PROCESS/CREATE|21": 41,
+    "sysclient0372|PROCESS/CREATE|22": 46,
+    "sysclient0372|PROCESS/CREATE|23": 38,
+    "sysclient0371|SHELL/COMMAND|19": 52,
+    "sysclient0371|PROCESS/CREATE|19": 63,
+    "sysclient0371|PROCESS/CREATE|20": 284,
+    "sysclient0371|SHELL/COMMAND|20": 1,
+    "sysclient0371|PROCESS/CREATE|21": 252,
+    "sysclient0371|PROCESS/CREATE|22": 200,
+    "sysclient0371|PROCESS/CREATE|23": 63,
+    "sysclient0359|SHELL/COMMAND|19": 52,
+    "sysclient0359|PROCESS/CREATE|19": 63,
+    "sysclient0359|PROCESS/CREATE|20": 421,
+    "sysclient0359|SHELL/COMMAND|20": 1,
+    "sysclient0359|PROCESS/CREATE|21": 209,
+    "sysclient0359|PROCESS/CREATE|22": 223,
+    "sysclient0359|PROCESS/CREATE|23": 329,
+    "sysclient0396|SHELL/COMMAND|19": 52,
+    "sysclient0396|PROCESS/CREATE|19": 72,
+    "sysclient0396|PROCESS/CREATE|20": 8,
+    "sysclient0378|SHELL/COMMAND|19": 52,
+    "sysclient0378|PROCESS/CREATE|19": 74,
+    "sysclient0378|PROCESS/CREATE|20": 7,
+    "sysclient0377|SHELL/COMMAND|19": 52,
+    "sysclient0377|PROCESS/CREATE|19": 62,
+    "sysclient0377|PROCESS/CREATE|20": 296,
+    "sysclient0377|SHELL/COMMAND|20": 1,
+    "sysclient0377|PROCESS/CREATE|21": 14,
+    "sysclient0377|PROCESS/CREATE|22": 23,
+    "sysclient0377|PROCESS/CREATE|23": 12,
+    "sysclient0416|SHELL/COMMAND|19": 52,
+    "sysclient0416|PROCESS/CREATE|19": 59,
+    "sysclient0416|PROCESS/CREATE|20": 238,
+    "sysclient0416|SHELL/COMMAND|20": 1,
+    "sysclient0416|PROCESS/CREATE|21": 37,
+    "sysclient0416|PROCESS/CREATE|22": 42,
+    "sysclient0416|PROCESS/CREATE|23": 32,
+    "sysclient0418|SHELL/COMMAND|19": 52,
+    "sysclient0418|PROCESS/CREATE|19": 60,
+    "sysclient0418|PROCESS/CREATE|20": 377,
+    "sysclient0418|SHELL/COMMAND|20": 1,
+    "sysclient0418|PROCESS/CREATE|21": 271,
+    "sysclient0418|PROCESS/CREATE|22": 256,
+    "sysclient0418|PROCESS/CREATE|23": 246,
+    "sysclient0411|SHELL/COMMAND|19": 52,
+    "sysclient0411|PROCESS/CREATE|19": 59,
+    "sysclient0411|PROCESS/CREATE|20": 7,
+    "sysclient0429|SHELL/COMMAND|19": 52,
+    "sysclient0429|PROCESS/CREATE|19": 64,
+    "sysclient0429|PROCESS/CREATE|20": 343,
+    "sysclient0429|SHELL/COMMAND|20": 1,
+    "sysclient0429|PROCESS/CREATE|21": 181,
+    "sysclient0429|PROCESS/CREATE|22": 210,
+    "sysclient0429|PROCESS/CREATE|23": 266,
+    "sysclient0432|SHELL/COMMAND|19": 52,
+    "sysclient0432|PROCESS/CREATE|19": 59,
+    "sysclient0432|PROCESS/CREATE|20": 354,
+    "sysclient0432|SHELL/COMMAND|20": 1,
+    "sysclient0432|PROCESS/CREATE|21": 238,
+    "sysclient0432|PROCESS/CREATE|22": 181,
+    "sysclient0432|PROCESS/CREATE|23": 357,
+    "sysclient0440|SHELL/COMMAND|19": 52,
+    "sysclient0440|PROCESS/CREATE|19": 66,
+    "sysclient0440|PROCESS/CREATE|20": 11,
+    "sysclient0454|SHELL/COMMAND|19": 52,
+    "sysclient0454|PROCESS/CREATE|19": 61,
+    "sysclient0454|PROCESS/CREATE|20": 333,
+    "sysclient0454|SHELL/COMMAND|20": 1,
+    "sysclient0454|PROCESS/CREATE|21": 201,
+    "sysclient0454|PROCESS/CREATE|22": 155,
+    "sysclient0454|PROCESS/CREATE|23": 257,
+    "sysclient0469|SHELL/COMMAND|19": 52,
+    "sysclient0469|PROCESS/CREATE|19": 62,
+    "sysclient0469|PROCESS/CREATE|20": 442,
+    "sysclient0469|SHELL/COMMAND|20": 1,
+    "sysclient0469|PROCESS/CREATE|21": 220,
+    "sysclient0469|PROCESS/CREATE|22": 259,
+    "sysclient0469|PROCESS/CREATE|23": 373,
+    "sysclient0460|SHELL/COMMAND|19": 52,
+    "sysclient0460|PROCESS/CREATE|19": 64,
+    "sysclient0460|PROCESS/CREATE|20": 339,
+    "sysclient0460|SHELL/COMMAND|20": 1,
+    "sysclient0460|PROCESS/CREATE|21": 172,
+    "sysclient0460|PROCESS/CREATE|22": 174,
+    "sysclient0460|PROCESS/CREATE|23": 299,
+    "sysclient0491|SHELL/COMMAND|19": 44,
+    "sysclient0491|SHELL/COMMAND|20": 8,
+    "sysclient0491|PROCESS/CREATE|20": 71,
+    "sysclient0490|SHELL/COMMAND|19": 49,
+    "sysclient0490|SHELL/COMMAND|20": 4,
+    "sysclient0490|PROCESS/CREATE|20": 414,
+    "sysclient0490|PROCESS/CREATE|21": 262,
+    "sysclient0490|PROCESS/CREATE|22": 166,
+    "sysclient0490|PROCESS/CREATE|23": 293,
+    "sysclient0492|SHELL/COMMAND|19": 34,
+    "sysclient0492|SHELL/COMMAND|20": 18,
+    "sysclient0492|PROCESS/CREATE|20": 70,
+    "sysclient0064|SHELL/COMMAND|19": 52,
+    "sysclient0064|PROCESS/CREATE|19": 83,
+    "sysclient0064|PROCESS/CREATE|20": 19,
+    "sysclient0074|SHELL/COMMAND|19": 52,
+    "sysclient0074|PROCESS/CREATE|19": 78,
+    "sysclient0074|PROCESS/CREATE|20": 19,
+    "sysclient0072|SHELL/COMMAND|19": 52,
+    "sysclient0072|PROCESS/CREATE|19": 76,
+    "sysclient0072|PROCESS/CREATE|20": 17
+  },
+  "sample_counts": {
+    "PROCESS/CREATE|1": 746,
+    "SHELL/COMMAND|1": 168405,
+    "SHELL/COMMAND|0": 380,
+    "PROCESS/CREATE|0": 1239
+  },
+  "records_sha256": "be2ac059da40632c12d22a492b917784dfb4d75c9ff736a5b12eb18e719bb8cc",
+  "records": 170770,
+  "total_benign_lines_scanned": 30676381,
+  "host_to_campaign": {
+    "sysclient0104": "sc1",
+    "sysclient0170": "sc1",
+    "sysclient0201": "sc1",
+    "sysclient0205": "sc1",
+    "sysclient0255": "sc1",
+    "sysclient0321": "sc1",
+    "sysclient0355": "sc1",
+    "sysclient0402": "sc1",
+    "sysclient0419": "sc1",
+    "sysclient0462": "sc1",
+    "sysclient0503": "sc1",
+    "sysclient0559": "sc1",
+    "sysclient0609": "sc1",
+    "sysclient0660": "sc1",
+    "sysclient0771": "sc1",
+    "sysclient0874": "sc1",
+    "sysclient0955": "sc1",
+    "sysclient0005": "sc2",
+    "sysclient0010": "sc2",
+    "sysclient0069": "sc2",
+    "sysclient0203": "sc2",
+    "sysclient0358": "sc2",
+    "sysclient0501": "sc2",
+    "sysclient0618": "sc2",
+    "sysclient0811": "sc2",
+    "sysclient0851": "sc2",
+    "sysclient0974": "sc2",
+    "sysclient0051": "sc3",
+    "sysclient0351": "sc3"
+  },
+  "tier_status": "documented_seed_vs_descendant_not_resolved_no_T1_claim",
+  "sensitivity_exclusion_counts": {
+    "PROCESS/CREATE": 93
+  }
+}

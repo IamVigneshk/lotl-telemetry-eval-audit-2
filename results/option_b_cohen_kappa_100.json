@@ -1,0 +1,23 @@
+{
+  "n_items": 100,
+  "cohen_kappa_3class": 0.634,
+  "raw_agreement_3class": 0.8,
+  "n_both_decided_binary": 77,
+  "cohen_kappa_binary_decided": 0.9677,
+  "raw_agreement_binary_decided": 0.987,
+  "rater_confusion_3class": {
+    "benign|benign": 55,
+    "benign|malicious": 1,
+    "benign|uncertain": 14,
+    "malicious|malicious": 21,
+    "malicious|uncertain": 4,
+    "uncertain|malicious": 1,
+    "uncertain|uncertain": 4
+  },
+  "consensus_vs_legacy": {
+    "legacy_negative->benign": 31,
+    "legacy_negative->malicious": 5,
+    "legacy_positive->benign": 24,
+    "legacy_positive->malicious": 16
+  }
+}

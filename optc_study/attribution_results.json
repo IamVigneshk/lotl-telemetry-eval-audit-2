@@ -1,0 +1,1294 @@
+{
+  "status": "completed",
+  "scope": "upstream_process_attribution_vs_preattack_not_adjudicated",
+  "unit_primary": "PROCESS/CREATE",
+  "access_mask_boundary": "unsupported",
+  "models": {
+    "bge": [
+      "BAAI/bge-small-en-v1.5",
+      "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "cls"
+    ],
+    "secbert": [
+      "jackaduma/SecBERT",
+      "7c603df5bc4c5ba9c731bcc2ea0ab2db36e104cb",
+      "masked_mean"
+    ],
+    "qwen3": [
+      "Qwen/Qwen3-Embedding-0.6B",
+      "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+      "last_token"
+    ]
+  },
+  "environment": {
+    "torch": "2.6.0",
+    "transformers": "4.51.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.6.1",
+    "huggingface-hub": "0.30.2",
+    "gpu": "Tesla T4",
+    "python": "3.13.16"
+  },
+  "records_sha256": "be2ac059da40632c12d22a492b917784dfb4d75c9ff736a5b12eb18e719bb8cc",
+  "script_sha256": "09ebda1b832150a1369f06af1ec6a6c3c1ec77c1a655d248294bf1833554de8d",
+  "units": {
+    "PROCESS/CREATE": {
+      "filter_report": {
+        "input": 1985,
+        "cross_class_payloads": 9,
+        "cross_partition_excluded": 1087,
+        "conflicting_label_excluded": 2,
+        "within_partition_duplicates_removed": 76,
+        "retained": 820
+      },
+      "partitions": {
+        "sc1": {
+          "n": 571,
+          "positive": 523,
+          "negative": 48,
+          "hosts": [
+            "sysclient0064",
+            "sysclient0115",
+            "sysclient0162",
+            "sysclient0169",
+            "sysclient0201",
+            "sysclient0202",
+            "sysclient0252",
+            "sysclient0277",
+            "sysclient0281",
+            "sysclient0341",
+            "sysclient0346",
+            "sysclient0372",
+            "sysclient0396",
+            "sysclient0402",
+            "sysclient0609",
+            "sysclient0660"
+          ]
+        },
+        "sc2": {
+          "n": 134,
+          "positive": 72,
+          "negative": 62,
+          "hosts": [
+            "sysclient0005",
+            "sysclient0010",
+            "sysclient0106",
+            "sysclient0121",
+            "sysclient0264",
+            "sysclient0279",
+            "sysclient0303",
+            "sysclient0305",
+            "sysclient0333",
+            "sysclient0371",
+            "sysclient0377",
+            "sysclient0416",
+            "sysclient0429",
+            "sysclient0440",
+            "sysclient0454",
+            "sysclient0501",
+            "sysclient0811",
+            "sysclient0974"
+          ]
+        },
+        "sc3": {
+          "n": 115,
+          "positive": 53,
+          "negative": 62,
+          "hosts": [
+            "sysclient0051",
+            "sysclient0072",
+            "sysclient0074",
+            "sysclient0220",
+            "sysclient0221",
+            "sysclient0254",
+            "sysclient0309",
+            "sysclient0351",
+            "sysclient0359",
+            "sysclient0378",
+            "sysclient0418",
+            "sysclient0432",
+            "sysclient0460",
+            "sysclient0469",
+            "sysclient0490",
+            "sysclient0492"
+          ]
+        }
+      },
+      "models": {
+        "tfidf": {
+          "folds": [
+            {
+              "test_campaign": "sc1",
+              "validation_campaign": "sc2",
+              "training_campaign": "sc3",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.8763942001274696,
+                "average_precision": 0.9778574914782145,
+                "test_prevalence": 0.9159369527145359,
+                "test_positive": 523,
+                "test_negative": 48,
+                "validation_negatives": 62,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                7
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 523,
+                  "negative": 48
+                },
+                "metrics": {
+                  "roc_auc": 0.8763942001274696,
+                  "average_precision": 0.9778574914782145,
+                  "test_prevalence": 0.9159369527145359,
+                  "test_positive": 523,
+                  "test_negative": 48,
+                  "validation_negatives": 62,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 350,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            },
+            {
+              "test_campaign": "sc2",
+              "validation_campaign": "sc3",
+              "training_campaign": "sc1",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.6207437275985663,
+                "average_precision": 0.7369695286303106,
+                "test_prevalence": 0.5373134328358209,
+                "test_positive": 72,
+                "test_negative": 62,
+                "validation_negatives": 62,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                11
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 71,
+                  "negative": 62
+                },
+                "metrics": {
+                  "roc_auc": 0.6206269877328487,
+                  "average_precision": 0.7364108448346086,
+                  "test_prevalence": 0.5338345864661654,
+                  "test_positive": 71,
+                  "test_negative": 62,
+                  "validation_negatives": 62,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 96,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            },
+            {
+              "test_campaign": "sc3",
+              "validation_campaign": "sc1",
+              "training_campaign": "sc2",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.9497869750456482,
+                "average_precision": 0.9418462106804726,
+                "test_prevalence": 0.4608695652173913,
+                "test_positive": 53,
+                "test_negative": 62,
+                "validation_negatives": 48,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                8
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 3,
+                  "negative": 62
+                },
+                "metrics": {
+                  "roc_auc": 1.0,
+                  "average_precision": 1.0,
+                  "test_prevalence": 0.046153846153846156,
+                  "test_positive": 3,
+                  "test_negative": 62,
+                  "validation_negatives": 48,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 56,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            }
+          ],
+          "status": "completed",
+          "elapsed_seconds": 0.43063062300007005
+        },
+        "bge": {
+          "folds": [
+            {
+              "test_campaign": "sc1",
+              "validation_campaign": "sc2",
+              "training_campaign": "sc3",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.8762348629700446,
+                "average_precision": 0.9621833783189644,
+                "test_prevalence": 0.9159369527145359,
+                "test_positive": 523,
+                "test_negative": 48,
+                "validation_negatives": 62,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                9
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 523,
+                  "negative": 48
+                },
+                "metrics": {
+                  "roc_auc": 0.8762348629700446,
+                  "average_precision": 0.9621833783189644,
+                  "test_prevalence": 0.9159369527145359,
+                  "test_positive": 523,
+                  "test_negative": 48,
+                  "validation_negatives": 62,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 350,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            },
+            {
+              "test_campaign": "sc2",
+              "validation_campaign": "sc3",
+              "training_campaign": "sc1",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.6084229390681003,
+                "average_precision": 0.7464074092929116,
+                "test_prevalence": 0.5373134328358209,
+                "test_positive": 72,
+                "test_negative": 62,
+                "validation_negatives": 62,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                11
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 71,
+                  "negative": 62
+                },
+                "metrics": {
+                  "roc_auc": 0.6042707860063607,
+                  "average_precision": 0.7424996060181994,
+                  "test_prevalence": 0.5338345864661654,
+                  "test_positive": 71,
+                  "test_negative": 62,
+                  "validation_negatives": 62,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 96,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            },
+            {
+              "test_campaign": "sc3",
+              "validation_campaign": "sc1",
+              "training_campaign": "sc2",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.8575776019476568,
+                "average_precision": 0.7792639714916638,
+                "test_prevalence": 0.4608695652173913,
+                "test_positive": 53,
+                "test_negative": 62,
+                "validation_negatives": 48,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                7
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 3,
+                  "negative": 62
+                },
+                "metrics": {
+                  "roc_auc": 0.8817204301075269,
+                  "average_precision": 0.2051948051948052,
+                  "test_prevalence": 0.046153846153846156,
+                  "test_positive": 3,
+                  "test_negative": 62,
+                  "validation_negatives": 48,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 56,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            }
+          ],
+          "length_stats": {
+            "truncated_events": 0,
+            "n": 820,
+            "maximum_untruncated_tokens": 257,
+            "by_pool": {
+              "positive": {
+                "n": 648,
+                "truncated_events": 0
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 172,
+                "truncated_events": 0
+              }
+            },
+            "unique_texts_encoded": 820
+          },
+          "model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+          "control_length_stats": {
+            "truncated_events": 0,
+            "n": 3526,
+            "maximum_untruncated_tokens": 237,
+            "by_pool": {
+              "positive": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 3526,
+                "truncated_events": 0
+              }
+            },
+            "unique_texts_encoded": 364
+          },
+          "truncation_by_partition_class": {
+            "sc1|0": {
+              "n": 48,
+              "truncated": 0
+            },
+            "sc1|1": {
+              "n": 523,
+              "truncated": 0
+            },
+            "sc2|0": {
+              "n": 62,
+              "truncated": 0
+            },
+            "sc2|1": {
+              "n": 72,
+              "truncated": 0
+            },
+            "sc3|0": {
+              "n": 62,
+              "truncated": 0
+            },
+            "sc3|1": {
+              "n": 53,
+              "truncated": 0
+            }
+          },
+          "status": "completed",
+          "elapsed_seconds": 9.804855106000105
+        },
+        "secbert": {
+          "folds": [
+            {
+              "test_campaign": "sc1",
+              "validation_campaign": "sc2",
+              "training_campaign": "sc3",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.6660691523263225,
+                "average_precision": 0.9348882685746196,
+                "test_prevalence": 0.9159369527145359,
+                "test_positive": 523,
+                "test_negative": 48,
+                "validation_negatives": 62,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                14
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 523,
+                  "negative": 48
+                },
+                "metrics": {
+                  "roc_auc": 0.6660691523263225,
+                  "average_precision": 0.9348882685746196,
+                  "test_prevalence": 0.9159369527145359,
+                  "test_positive": 523,
+                  "test_negative": 48,
+                  "validation_negatives": 62,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 350,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            },
+            {
+              "test_campaign": "sc2",
+              "validation_campaign": "sc3",
+              "training_campaign": "sc1",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.5779569892473118,
+                "average_precision": 0.7089677244449157,
+                "test_prevalence": 0.5373134328358209,
+                "test_positive": 72,
+                "test_negative": 62,
+                "validation_negatives": 62,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                13
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 71,
+                  "negative": 62
+                },
+                "metrics": {
+                  "roc_auc": 0.5770104497955475,
+                  "average_precision": 0.7077954709384626,
+                  "test_prevalence": 0.5338345864661654,
+                  "test_positive": 71,
+                  "test_negative": 62,
+                  "validation_negatives": 62,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 96,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            },
+            {
+              "test_campaign": "sc3",
+              "validation_campaign": "sc1",
+              "training_campaign": "sc2",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.7111990261716372,
+                "average_precision": 0.6539231665527947,
+                "test_prevalence": 0.4608695652173913,
+                "test_positive": 53,
+                "test_negative": 62,
+                "validation_negatives": 48,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                9
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 3,
+                  "negative": 62
+                },
+                "metrics": {
+                  "roc_auc": 0.7096774193548386,
+                  "average_precision": 0.09837164750957855,
+                  "test_prevalence": 0.046153846153846156,
+                  "test_positive": 3,
+                  "test_negative": 62,
+                  "validation_negatives": 48,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 56,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            }
+          ],
+          "length_stats": {
+            "truncated_events": 0,
+            "n": 820,
+            "maximum_untruncated_tokens": 217,
+            "by_pool": {
+              "positive": {
+                "n": 648,
+                "truncated_events": 0
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 172,
+                "truncated_events": 0
+              }
+            },
+            "unique_texts_encoded": 820
+          },
+          "model_revision": "7c603df5bc4c5ba9c731bcc2ea0ab2db36e104cb",
+          "control_length_stats": {
+            "truncated_events": 0,
+            "n": 3526,
+            "maximum_untruncated_tokens": 201,
+            "by_pool": {
+              "positive": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 3526,
+                "truncated_events": 0
+              }
+            },
+            "unique_texts_encoded": 364
+          },
+          "truncation_by_partition_class": {
+            "sc1|0": {
+              "n": 48,
+              "truncated": 0
+            },
+            "sc1|1": {
+              "n": 523,
+              "truncated": 0
+            },
+            "sc2|0": {
+              "n": 62,
+              "truncated": 0
+            },
+            "sc2|1": {
+              "n": 72,
+              "truncated": 0
+            },
+            "sc3|0": {
+              "n": 62,
+              "truncated": 0
+            },
+            "sc3|1": {
+              "n": 53,
+              "truncated": 0
+            }
+          },
+          "status": "completed",
+          "elapsed_seconds": 11.70427414400001
+        },
+        "qwen3": {
+          "folds": [
+            {
+              "test_campaign": "sc1",
+              "validation_campaign": "sc2",
+              "training_campaign": "sc3",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.9381771829190567,
+                "average_precision": 0.9772977063339894,
+                "test_prevalence": 0.9159369527145359,
+                "test_positive": 523,
+                "test_negative": 48,
+                "validation_negatives": 62,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                8
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 523,
+                  "negative": 48
+                },
+                "metrics": {
+                  "roc_auc": 0.9381771829190567,
+                  "average_precision": 0.9772977063339894,
+                  "test_prevalence": 0.9159369527145359,
+                  "test_positive": 523,
+                  "test_negative": 48,
+                  "validation_negatives": 62,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 350,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            },
+            {
+              "test_campaign": "sc2",
+              "validation_campaign": "sc3",
+              "training_campaign": "sc1",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.6120071684587813,
+                "average_precision": 0.7505678150225794,
+                "test_prevalence": 0.5373134328358209,
+                "test_positive": 72,
+                "test_negative": 62,
+                "validation_negatives": 62,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                9
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 71,
+                  "negative": 62
+                },
+                "metrics": {
+                  "roc_auc": 0.6083598364379827,
+                  "average_precision": 0.7473494403346805,
+                  "test_prevalence": 0.5338345864661654,
+                  "test_positive": 71,
+                  "test_negative": 62,
+                  "validation_negatives": 62,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 96,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            },
+            {
+              "test_campaign": "sc3",
+              "validation_campaign": "sc1",
+              "training_campaign": "sc2",
+              "status": "completed",
+              "metrics": {
+                "roc_auc": 0.9738283627510651,
+                "average_precision": 0.9308228894507893,
+                "test_prevalence": 0.4608695652173913,
+                "test_positive": 53,
+                "test_negative": 62,
+                "validation_negatives": 48,
+                "calibration_k": 0,
+                "operating_point": null
+              },
+              "classifier_iterations": [
+                10
+              ],
+              "sensitivity_subset": {
+                "definition": "exclude_conhost_and_conservative_migrated_PID_descendants",
+                "counts": {
+                  "positive": 3,
+                  "negative": 62
+                },
+                "metrics": {
+                  "roc_auc": 0.9354838709677419,
+                  "average_precision": 0.373015873015873,
+                  "test_prevalence": 0.046153846153846156,
+                  "test_positive": 3,
+                  "test_negative": 62,
+                  "validation_negatives": 48,
+                  "calibration_k": 0,
+                  "operating_point": null
+                }
+              },
+              "control_pools": {
+                "same_host_preattack": {
+                  "n": 56,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                },
+                "attack_day_not_attributed": {
+                  "n": 1008,
+                  "flagged": null,
+                  "status": "threshold_unavailable"
+                }
+              }
+            }
+          ],
+          "length_stats": {
+            "truncated_events": 0,
+            "n": 820,
+            "maximum_untruncated_tokens": 354,
+            "by_pool": {
+              "positive": {
+                "n": 648,
+                "truncated_events": 0
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 172,
+                "truncated_events": 0
+              }
+            },
+            "unique_texts_encoded": 820
+          },
+          "model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+          "control_length_stats": {
+            "truncated_events": 0,
+            "n": 3526,
+            "maximum_untruncated_tokens": 199,
+            "by_pool": {
+              "positive": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 3526,
+                "truncated_events": 0
+              }
+            },
+            "unique_texts_encoded": 364
+          },
+          "truncation_by_partition_class": {
+            "sc1|0": {
+              "n": 48,
+              "truncated": 0
+            },
+            "sc1|1": {
+              "n": 523,
+              "truncated": 0
+            },
+            "sc2|0": {
+              "n": 62,
+              "truncated": 0
+            },
+            "sc2|1": {
+              "n": 72,
+              "truncated": 0
+            },
+            "sc3|0": {
+              "n": 62,
+              "truncated": 0
+            },
+            "sc3|1": {
+              "n": 53,
+              "truncated": 0
+            }
+          },
+          "status": "completed",
+          "elapsed_seconds": 69.97069127600025
+        }
+      }
+    },
+    "SHELL/COMMAND": {
+      "filter_report": {
+        "input": 168785,
+        "cross_class_payloads": 0,
+        "cross_partition_excluded": 104644,
+        "conflicting_label_excluded": 0,
+        "within_partition_duplicates_removed": 57772,
+        "retained": 6369
+      },
+      "partitions": {
+        "sc1": {
+          "n": 3198,
+          "positive": 3185,
+          "negative": 13,
+          "hosts": [
+            "sysclient0064",
+            "sysclient0104",
+            "sysclient0170",
+            "sysclient0201",
+            "sysclient0205",
+            "sysclient0252",
+            "sysclient0255",
+            "sysclient0321",
+            "sysclient0346",
+            "sysclient0355",
+            "sysclient0396",
+            "sysclient0402",
+            "sysclient0419",
+            "sysclient0462",
+            "sysclient0503",
+            "sysclient0559",
+            "sysclient0609",
+            "sysclient0660",
+            "sysclient0771",
+            "sysclient0874",
+            "sysclient0955"
+          ]
+        },
+        "sc2": {
+          "n": 3161,
+          "positive": 3148,
+          "negative": 13,
+          "hosts": [
+            "sysclient0005",
+            "sysclient0010",
+            "sysclient0069",
+            "sysclient0203",
+            "sysclient0305",
+            "sysclient0333",
+            "sysclient0358",
+            "sysclient0377",
+            "sysclient0416",
+            "sysclient0501",
+            "sysclient0618",
+            "sysclient0811",
+            "sysclient0851"
+          ]
+        },
+        "sc3": {
+          "n": 10,
+          "positive": 0,
+          "negative": 10,
+          "hosts": [
+            "sysclient0359",
+            "sysclient0378",
+            "sysclient0432",
+            "sysclient0490",
+            "sysclient0491",
+            "sysclient0492"
+          ]
+        }
+      },
+      "models": {
+        "tfidf": {
+          "folds": [
+            {
+              "test_campaign": "sc1",
+              "validation_campaign": "sc2",
+              "training_campaign": "sc3",
+              "status": "unavailable_missing_class_after_filtering"
+            },
+            {
+              "test_campaign": "sc2",
+              "validation_campaign": "sc3",
+              "training_campaign": "sc1",
+              "status": "unavailable_missing_class_after_filtering"
+            },
+            {
+              "test_campaign": "sc3",
+              "validation_campaign": "sc1",
+              "training_campaign": "sc2",
+              "status": "unavailable_missing_class_after_filtering"
+            }
+          ],
+          "status": "completed",
+          "elapsed_seconds": 0.0014777880001020094
+        },
+        "bge": {
+          "folds": [
+            {
+              "test_campaign": "sc1",
+              "validation_campaign": "sc2",
+              "training_campaign": "sc3",
+              "status": "unavailable_missing_class_after_filtering"
+            },
+            {
+              "test_campaign": "sc2",
+              "validation_campaign": "sc3",
+              "training_campaign": "sc1",
+              "status": "unavailable_missing_class_after_filtering"
+            },
+            {
+              "test_campaign": "sc3",
+              "validation_campaign": "sc1",
+              "training_campaign": "sc2",
+              "status": "unavailable_missing_class_after_filtering"
+            }
+          ],
+          "length_stats": {
+            "truncated_events": 631,
+            "n": 6369,
+            "maximum_untruncated_tokens": 7631,
+            "by_pool": {
+              "positive": {
+                "n": 6333,
+                "truncated_events": 628
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 36,
+                "truncated_events": 3
+              }
+            },
+            "unique_texts_encoded": 6369
+          },
+          "model_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+          "control_length_stats": {
+            "truncated_events": 14,
+            "n": 254,
+            "maximum_untruncated_tokens": 4973,
+            "by_pool": {
+              "positive": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 254,
+                "truncated_events": 14
+              }
+            },
+            "unique_texts_encoded": 59
+          },
+          "truncation_by_partition_class": {
+            "sc1|0": {
+              "n": 13,
+              "truncated": 1
+            },
+            "sc1|1": {
+              "n": 3185,
+              "truncated": 348
+            },
+            "sc2|0": {
+              "n": 13,
+              "truncated": 2
+            },
+            "sc2|1": {
+              "n": 3148,
+              "truncated": 280
+            },
+            "sc3|0": {
+              "n": 10,
+              "truncated": 0
+            },
+            "sc3|1": {
+              "n": 0,
+              "truncated": 0
+            }
+          },
+          "status": "completed",
+          "elapsed_seconds": 83.23775107200026
+        },
+        "secbert": {
+          "folds": [
+            {
+              "test_campaign": "sc1",
+              "validation_campaign": "sc2",
+              "training_campaign": "sc3",
+              "status": "unavailable_missing_class_after_filtering"
+            },
+            {
+              "test_campaign": "sc2",
+              "validation_campaign": "sc3",
+              "training_campaign": "sc1",
+              "status": "unavailable_missing_class_after_filtering"
+            },
+            {
+              "test_campaign": "sc3",
+              "validation_campaign": "sc1",
+              "training_campaign": "sc2",
+              "status": "unavailable_missing_class_after_filtering"
+            }
+          ],
+          "length_stats": {
+            "truncated_events": 610,
+            "n": 6369,
+            "maximum_untruncated_tokens": 6765,
+            "by_pool": {
+              "positive": {
+                "n": 6333,
+                "truncated_events": 607
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 36,
+                "truncated_events": 3
+              }
+            },
+            "unique_texts_encoded": 6369
+          },
+          "model_revision": "7c603df5bc4c5ba9c731bcc2ea0ab2db36e104cb",
+          "control_length_stats": {
+            "truncated_events": 14,
+            "n": 254,
+            "maximum_untruncated_tokens": 3864,
+            "by_pool": {
+              "positive": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 254,
+                "truncated_events": 14
+              }
+            },
+            "unique_texts_encoded": 59
+          },
+          "truncation_by_partition_class": {
+            "sc1|0": {
+              "n": 13,
+              "truncated": 1
+            },
+            "sc1|1": {
+              "n": 3185,
+              "truncated": 344
+            },
+            "sc2|0": {
+              "n": 13,
+              "truncated": 2
+            },
+            "sc2|1": {
+              "n": 3148,
+              "truncated": 263
+            },
+            "sc3|0": {
+              "n": 10,
+              "truncated": 0
+            },
+            "sc3|1": {
+              "n": 0,
+              "truncated": 0
+            }
+          },
+          "status": "completed",
+          "elapsed_seconds": 98.63658745400016
+        },
+        "qwen3": {
+          "folds": [
+            {
+              "test_campaign": "sc1",
+              "validation_campaign": "sc2",
+              "training_campaign": "sc3",
+              "status": "unavailable_missing_class_after_filtering"
+            },
+            {
+              "test_campaign": "sc2",
+              "validation_campaign": "sc3",
+              "training_campaign": "sc1",
+              "status": "unavailable_missing_class_after_filtering"
+            },
+            {
+              "test_campaign": "sc3",
+              "validation_campaign": "sc1",
+              "training_campaign": "sc2",
+              "status": "unavailable_missing_class_after_filtering"
+            }
+          ],
+          "length_stats": {
+            "truncated_events": 625,
+            "n": 6369,
+            "maximum_untruncated_tokens": 8657,
+            "by_pool": {
+              "positive": {
+                "n": 6333,
+                "truncated_events": 622
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 36,
+                "truncated_events": 3
+              }
+            },
+            "unique_texts_encoded": 6369
+          },
+          "model_revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+          "control_length_stats": {
+            "truncated_events": 14,
+            "n": 254,
+            "maximum_untruncated_tokens": 3745,
+            "by_pool": {
+              "positive": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "hard_negative": {
+                "n": 0,
+                "truncated_events": 0
+              },
+              "background": {
+                "n": 254,
+                "truncated_events": 14
+              }
+            },
+            "unique_texts_encoded": 59
+          },
+          "truncation_by_partition_class": {
+            "sc1|0": {
+              "n": 13,
+              "truncated": 1
+            },
+            "sc1|1": {
+              "n": 3185,
+              "truncated": 362
+            },
+            "sc2|0": {
+              "n": 13,
+              "truncated": 2
+            },
+            "sc2|1": {
+              "n": 3148,
+              "truncated": 260
+            },
+            "sc3|0": {
+              "n": 10,
+              "truncated": 0
+            },
+            "sc3|1": {
+              "n": 0,
+              "truncated": 0
+            }
+          },
+          "status": "completed",
+          "elapsed_seconds": 861.5288124120002
+        }
+      }
+    }
+  }
+}

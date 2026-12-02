@@ -1,0 +1,133 @@
+{
+  "rules_compiled": 1404,
+  "rules_by_category": {
+    "dns_query": 23,
+    "process_access": 23,
+    "process_creation": 1193,
+    "ps_script": 165
+  },
+  "test_positives": 96,
+  "test_paired_negatives": 96,
+  "test_background": 77872,
+  "pooled_auc_by_rule_count": 0.598797,
+  "paired_auc_by_rule_count": 0.594672,
+  "pair_wins": 19,
+  "pair_ties": 77,
+  "pair_losses": 0,
+  "any_rule_match_operating_point": {
+    "flagged_pos": 19,
+    "rule_recall": 0.197917,
+    "flagged_paired_neg": 1,
+    "flagged_bg": 27,
+    "flagged_total_neg": 28,
+    "test_flag_rate_pct": 0.035912
+  },
+  "by_axis": {
+    "access_mask_boundary": {
+      "n": 30,
+      "pos_hit": 4,
+      "pos_recall": 0.133333,
+      "neg_hit": 0
+    },
+    "benign_admin_twin": {
+      "n": 6,
+      "pos_hit": 6,
+      "pos_recall": 1.0,
+      "neg_hit": 0
+    },
+    "entropy_obfuscation": {
+      "n": 11,
+      "pos_hit": 8,
+      "pos_recall": 0.727273,
+      "neg_hit": 1
+    },
+    "lineage_inversion": {
+      "n": 49,
+      "pos_hit": 1,
+      "pos_recall": 0.020408,
+      "neg_hit": 0
+    }
+  },
+  "top_matched_rules": [
+    [
+      "pos:Suspicious Execution of Powershell with Base64",
+      7
+    ],
+    [
+      "pos:Non Interactive PowerShell Process Spawned",
+      6
+    ],
+    [
+      "pos:CreateDump Process Dump",
+      5
+    ],
+    [
+      "pos:LSASS Dump Keyword In CommandLine",
+      5
+    ],
+    [
+      "pos:PowerShell Base64 Encoded FromBase64String Cmdlet",
+      5
+    ],
+    [
+      "pos:HackTool - CobaltStrike BOF Injection Pattern",
+      4
+    ],
+    [
+      "pos:Potential Credential Dumping Activity Via LSASS",
+      4
+    ],
+    [
+      "pos:Suspicious Encoded PowerShell Command Line",
+      3
+    ],
+    [
+      "pos:Suspicious PowerShell Encoded Command Patterns",
+      3
+    ],
+    [
+      "pos:Malicious Base64 Encoded PowerShell Keywords in Command Lines",
+      3
+    ],
+    [
+      "pos:PowerShell Base64 Encoded IEX Cmdlet",
+      3
+    ],
+    [
+      "pos:Suspicious SYSTEM User Process Creation",
+      3
+    ],
+    [
+      "pos:Change PowerShell Policies to an Insecure Level",
+      2
+    ],
+    [
+      "pos:Suspicious PowerShell Parameter Substring",
+      2
+    ],
+    [
+      "pos:Net WebClient Casing Anomalies",
+      2
+    ],
+    [
+      "pos:Suspicious LNK Command-Line Padding with Whitespace Characters",
+      2
+    ],
+    [
+      "pos:Suspicious DNS Query Indicating Kerberos Coercion via DNS Object SPN Spoofing",
+      1
+    ],
+    [
+      "pos:HackTool - Empire PowerShell Launch Parameters",
+      1
+    ],
+    [
+      "pos:Suspicious Microsoft Office Child Process",
+      1
+    ],
+    [
+      "pos:Rundll32 Execution Without CommandLine Parameters",
+      1
+    ]
+  ]
+}

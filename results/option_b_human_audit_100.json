@@ -1,0 +1,28 @@
+{
+  "n_total": 100,
+  "n_legacy_positive": 50,
+  "n_legacy_negative": 50,
+  "confusion": {
+    "legacy_negative->benign": 39,
+    "legacy_negative->malicious": 7,
+    "legacy_negative->uncertain": 4,
+    "legacy_positive->benign": 31,
+    "legacy_positive->malicious": 18,
+    "legacy_positive->uncertain": 1
+  },
+  "legacy_positive_human_benign": 31,
+  "legacy_positive_human_benign_rate": 0.62,
+  "legacy_positive_human_benign_wilson95": [
+    0.4815,
+    0.7414
+  ],
+  "legacy_negative_human_malicious": 7,
+  "legacy_negative_human_malicious_rate": 0.14,
+  "legacy_negative_human_malicious_wilson95": [
+    0.0695,
+    0.2619
+  ],
+  "total_direct_contradictions": 38,
+  "total_uncertain": 5,
+  "decided_agreement_rate": 0.6
+}
